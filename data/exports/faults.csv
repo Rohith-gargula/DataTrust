@@ -1,0 +1,11 @@
+batch_id,run_key,dataset,scenario,expected_rule,expected_detected,status,publish_count
+cb158529-6f42-4652-8237-a6e06982b222,ecb_fx:distribution_shift,ecb_fx,distribution_shift,median_shift,1,REVIEW,0
+cb158529-6f42-4652-8237-a6e06982b222,ecb_fx:duplicate_key,ecb_fx,duplicate_key,unique_key,1,BLOCKED,0
+cb158529-6f42-4652-8237-a6e06982b222,ecb_fx:schema_change,ecb_fx,schema_change,schema_shape,1,BLOCKED,0
+cb158529-6f42-4652-8237-a6e06982b222,ecb_fx:stale_period,ecb_fx,stale_period,period_freshness,1,BLOCKED,0
+cb158529-6f42-4652-8237-a6e06982b222,ecb_fx:type_change,ecb_fx,type_change,field_types,1,BLOCKED,0
+cb158529-6f42-4652-8237-a6e06982b222,ecb_fx:unexpected_entity,ecb_fx,unexpected_entity,entity_domain,1,BLOCKED,0
+cb158529-6f42-4652-8237-a6e06982b222,weather_daily:invalid_range,weather_daily,invalid_range,numeric_bounds,1,BLOCKED,0
+cb158529-6f42-4652-8237-a6e06982b222,weather_daily:inverted_bounds,weather_daily,inverted_bounds,cross_field,1,BLOCKED,0
+cb158529-6f42-4652-8237-a6e06982b222,weather_daily:missing_period,weather_daily,missing_period,calendar_coverage,1,BLOCKED,0
+cb158529-6f42-4652-8237-a6e06982b222,weather_daily:null_metric,weather_daily,null_metric,required_values,1,BLOCKED,0

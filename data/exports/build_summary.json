@@ -1,0 +1,27 @@
+{
+  "batch_id": "cb158529-6f42-4652-8237-a6e06982b222",
+  "created_at_utc": "2026-12-26T22:11:32.738109+00:00",
+  "contract_version": "1.0.0",
+  "reference_hash": "b3a7d03e37d896143c8da247cf5b515d3e4d1be57b790f85191d85e87c6155ed",
+  "window_start": "2024-01-01",
+  "window_end": "2024-06-30",
+  "runs": 12,
+  "reference_rows": 924,
+  "passing_baselines": 2,
+  "detected_faults": 10,
+  "injected_faults": 10,
+  "blocked_runs": 9,
+  "review_runs": 1,
+  "published_rows": 924,
+  "simulated_published_rows": 0,
+  "source_snapshots": 4,
+  "reference_rows_by_dataset": {
+    "ecb_fx": 378,
+    "weather_daily": 546
+  },
+  "check_executions": 137,
+  "incident_rows": 15,
+  "passed_checks": 122,
+  "failed_checks": 15,
+  "skipped_checks": 0
+}

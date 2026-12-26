@@ -1,0 +1,57 @@
+{
+  "window_start": "2024-01-01",
+  "window_end": "2024-06-30",
+  "created_at_utc": "2026-12-26T22:01:06.439052+00:00",
+  "sources": [
+    {
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+GBP+JPY.EUR.SP00.A?startPeriod=2024-01-01&endPeriod=2024-06-30&format=csvdata",
+      "retrieved_at_utc": "2026-12-26T22:00:44.353985+00:00",
+      "sha256": "5424ac10306471af722bfc0ddaf1d7daf13765b4a5607f648e7543cbc7c63f6b",
+      "file": "ecb_fx.csv",
+      "bytes": 81043,
+      "dataset": "ecb_fx",
+      "rows": 378,
+      "provider": "ECB"
+    },
+    {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.52&longitude=13.405&start_date=2024-01-01&end_date=2024-06-30&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_sum&timezone=UTC",
+      "retrieved_at_utc": "2026-12-26T22:01:01.739795+00:00",
+      "sha256": "7858ad8e143fd07e0aecffca497d5f62e47df8005647e60d34057b2351c0ee95",
+      "file": "weather_berlin.json",
+      "bytes": 5327,
+      "dataset": "weather_daily",
+      "rows": 182,
+      "provider": "Open-Meteo"
+    },
+    {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5072&longitude=-0.1276&start_date=2024-01-01&end_date=2024-06-30&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_sum&timezone=UTC",
+      "retrieved_at_utc": "2026-12-26T22:01:03.396863+00:00",
+      "sha256": "9f53ecd9fd89665fde8ae51e210cbe9d32c97916406bde3a7f2a989fcf0a07fe",
+      "file": "weather_london.json",
+      "bytes": 5308,
+      "dataset": "weather_daily",
+      "rows": 182,
+      "provider": "Open-Meteo"
+    },
+    {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.6762&longitude=139.6503&start_date=2024-01-01&end_date=2024-06-30&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_sum&timezone=UTC",
+      "retrieved_at_utc": "2026-12-26T22:01:06.431444+00:00",
+      "sha256": "17ab515e9315c7deca57de2a69d20ac7d9b4a7ba71bb5f9d4640e43c9f8afe19",
+      "file": "weather_tokyo.json",
+      "bytes": 5394,
+      "dataset": "weather_daily",
+      "rows": 182,
+      "provider": "Open-Meteo"
+    }
+  ],
+  "datasets": {
+    "ecb_fx": {
+      "rows": 378,
+      "sha256": "e60253638d54dc358df3f2d5f2cecb4e5a33eef444a7b220856a4caf46e74a16"
+    },
+    "weather_daily": {
+      "rows": 546,
+      "sha256": "66455c7c0ded90c822dd953744fc8cdb67bcdb7cd166574e6b2473d9e2bf75c4"
+    }
+  }
+}

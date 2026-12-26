@@ -1,0 +1,36 @@
+{
+  "contract_version": "1.0.0",
+  "window_start": "2024-01-01",
+  "window_end": "2024-06-30",
+  "datasets": {
+    "ecb_fx": {
+      "title": "ECB reference FX rates",
+      "source": "European Central Bank",
+      "entity_key": "currency",
+      "entities": ["GBP","JPY","USD"],
+      "date_key": "date",
+      "calendar": "TARGET weekdays",
+      "closed_dates": ["2024-01-01","2024-03-29","2024-04-01","2024-05-01"],
+      "fields": {"currency":"str","date":"date","rate":"number"},
+      "bounds": {"rate":{"exclusive_min":0}},
+      "volume_threshold_fraction": 0.05,
+      "freshness_lag_days": 2,
+      "drift": {"field":"rate","method":"relative_median","threshold":0.10,"min_samples":20,"denominator_floor":0.000001}
+    },
+    "weather_daily": {
+      "title": "Historical daily weather",
+      "source": "Open-Meteo (Copernicus weather reanalysis)",
+      "entity_key": "city",
+      "entities": ["Berlin","London","Tokyo"],
+      "date_key": "date",
+      "calendar": "daily UTC",
+      "closed_dates": [],
+      "fields": {"city":"str","date":"date","temp_max_c":"number","temp_min_c":"number","precip_mm":"number"},
+      "bounds": {"temp_max_c":{"min":-80,"max":65},"temp_min_c":{"min":-90,"max":65},"precip_mm":{"min":0,"max":500}},
+      "relationship": {"lower":"temp_min_c","upper":"temp_max_c"},
+      "volume_threshold_fraction": 0.05,
+      "freshness_lag_days": 1,
+      "drift": {"field":"temp_max_c","method":"absolute_median","threshold":5.0,"min_samples":20}
+    }
+  }
+}
