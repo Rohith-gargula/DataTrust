@@ -1,4 +1,4 @@
-# DataTrust — Data Reliability Observatory
+# DataTrust â€” Data Reliability Observatory
 
 A reproducible data-quality and ETL monitoring portfolio project that answers a practical business question: **can downstream analysts trust the data before publishing it?**
 
@@ -20,6 +20,8 @@ DataTrust extracts real historical FX and weather data, applies versioned data c
 **Interpretation:** these are measured results for the included historical snapshot and ten intentionally injected scenarios, not a claim about production incident detection or live service availability.
 
 ## Interactive dashboard
+
+[Launch Live Dashboard](https://rohith-gargula.github.io/DataTrust/)
 
 [Open the dashboard source](dashboard.html) or open `dashboard.html` in your browser after cloning. The standalone dashboard needs no server or external JavaScript libraries.
 
@@ -43,7 +45,7 @@ A reporting system can contain duplicate keys, missing dates, incompatible schem
 
 - **ECB reference exchange rates:** USD, GBP and JPY against EUR; 378 observations across the TARGET working-day calendar.
 - **Open-Meteo historical weather:** Berlin, London and Tokyo; 546 daily observations of minimum/maximum temperature and precipitation; UTC.
-- Historical window: **1 January – 30 June 2024**. Source URLs, retrieval timestamps and hashes are included in [the reference manifest](data/reference/manifest.json).
+- Historical window: **1 January â€“ 30 June 2024**. Source URLs, retrieval timestamps and hashes are included in [the reference manifest](data/reference/manifest.json).
 
 See [data attribution and terms](DATA_LICENSE.md). The reference data is real historical data, while the fault scenarios are explicitly simulated.
 
