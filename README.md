@@ -1,4 +1,4 @@
-# DataTrust â€” Data Reliability Observatory
+# DataTrust | Data Reliability Observatory
 
 A reproducible data-quality and ETL monitoring portfolio project that answers a practical business question: **can downstream analysts trust the data before publishing it?**
 
@@ -45,7 +45,7 @@ A reporting system can contain duplicate keys, missing dates, incompatible schem
 
 - **ECB reference exchange rates:** USD, GBP and JPY against EUR; 378 observations across the TARGET working-day calendar.
 - **Open-Meteo historical weather:** Berlin, London and Tokyo; 546 daily observations of minimum/maximum temperature and precipitation; UTC.
-- Historical window: **1 January â€“ 30 June 2024**. Source URLs, retrieval timestamps and hashes are included in [the reference manifest](data/reference/manifest.json).
+- Historical window: **1 January – 30 June 2024**. Source URLs, retrieval timestamps and hashes are included in [the reference manifest](data/reference/manifest.json).
 
 See [data attribution and terms](DATA_LICENSE.md). The reference data is real historical data, while the fault scenarios are explicitly simulated.
 
