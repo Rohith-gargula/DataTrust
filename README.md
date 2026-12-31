@@ -1,5 +1,7 @@
 # DataTrust | Data Reliability Observatory
 
+![DataTrust project cover](https://raw.githubusercontent.com/Rohith-gargula/Rohith-gargula/main/gallery/DataTrust-cover.svg)
+
 A reproducible data-quality and ETL monitoring portfolio project that answers a practical business question: **can downstream analysts trust the data before publishing it?**
 
 DataTrust extracts real historical FX and weather data, applies versioned data contracts, records validation evidence in a SQL audit warehouse, and separates trusted observations from deliberately corrupted test inputs. A browser dashboard lets analysts investigate failures and decide what to quarantine, correct or review.
@@ -25,7 +27,12 @@ DataTrust extracts real historical FX and weather data, applies versioned data c
 
 [Open the dashboard source](dashboard.html) or open `dashboard.html` in your browser after cloning. The standalone dashboard needs no server or external JavaScript libraries.
 
+<details>
+<summary>View DataTrust incident triage dashboard</summary>
+
 ![DataTrust incident triage dashboard](docs/dashboard-preview.png)
+
+</details>
 
 ## Business use case
 
